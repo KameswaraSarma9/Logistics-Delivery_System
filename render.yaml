@@ -1,7 +1,7 @@
 services:
   - type: web
     name: logistics-backend
-    runtime: node
+    env: node
     rootDir: backend
     plan: free
     buildCommand: npm install
